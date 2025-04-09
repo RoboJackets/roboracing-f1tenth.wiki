@@ -1,4 +1,4 @@
-# Roboracing Wiki and Documentation🏎️💨
+# Roboracing Wiki and Documentation🏎️
 
 This is the home of all Roboracing Documentation, Meeting Notes, and Important Links for all competitions including AKS and F1-tenth.
 
