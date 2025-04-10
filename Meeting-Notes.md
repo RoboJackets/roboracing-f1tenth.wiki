@@ -8,4 +8,4 @@
 ## Jetson setup (from 4/8 Coc)
 1. Flash SD card (balena etcher)
 2. Insert SD card to Jetson and turn it on
-3. If it doesn't boot immediately, follow[this](https://forums.developer.nvidia.com/t/orin-nano-wont-boot-lt4launcher-attempting-recovery-boot/255302)`
+3. If it doesn't boot immediately, follow [this link](https://forums.developer.nvidia.com/t/orin-nano-wont-boot-lt4launcher-attempting-recovery-boot/255302)
