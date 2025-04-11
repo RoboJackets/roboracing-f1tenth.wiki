@@ -1,3 +1,12 @@
+## Setup
+### Booting up Jetson
+1. Flash SD card (use balena etcher)
+2. Insert SD card to Jetson and turn it on
+3. If it doesn't boot the OS immediately, follow [this link](https://forums.developer.nvidia.com/t/orin-nano-wont-boot-lt4launcher-attempting-recovery-boot/255302)
+### Installing ROS2 Humble
+Follow the instructions [here](https://docs.ros.org/en/humble/Installation/Alternatives/Ubuntu-Development-Setup.html). Keep in mind that `colcon build` will take over an hour to run.
+
+
 ## Network
 ### UDP connection setup Jetson Orin Nano
 1. Install netcat on Jetson if it doesn't already exist (check if package exists with command nc)
