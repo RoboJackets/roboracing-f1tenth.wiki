@@ -8,3 +8,4 @@
 
 ### 04/10 CoC
 - Successfully installed ROS2 Humble onto second Jetson.
+- Successfully able to send UDP messages to ROS Node
