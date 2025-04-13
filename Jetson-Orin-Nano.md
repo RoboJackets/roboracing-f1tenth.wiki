@@ -5,6 +5,7 @@
 3. If it doesn't boot the OS immediately, follow [this link](https://forums.developer.nvidia.com/t/orin-nano-wont-boot-lt4launcher-attempting-recovery-boot/255302)
 ### Installing ROS2 Humble
 Follow the instructions [here](https://docs.ros.org/en/humble/Installation/Alternatives/Ubuntu-Development-Setup.html). Keep in mind that `colcon build` will take over an hour to run.
+If package `rclpy` fails, then uninstall `python 2.7` with `sudo apt-get remove python2.7` and clear the build cache (`cd ~/ros2_humble` and `rm -rf build/ install/ log/`). Then try rebuilding.
 
 
 ## Network
