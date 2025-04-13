@@ -10,3 +10,9 @@
 - Successfully installed ROS2 Humble onto second Jetson
 - Successfully able to send UDP messages to ROS Node
 - Began writing python code for Lidar data processing
+
+### 04/13 SCC
+- Resolved ROS2 installation on second jetson (now it's actually installed)
+- Made progress on various camera filters
+- Preparing for next Sunday testing
+- Setting up ROS nodes for sending/receiving Ackermann messages
